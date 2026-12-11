@@ -131,7 +131,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <a href="https://www.linkedin.com/in/rudrasarker" target="_blank" className="hover:text-rose transition">💼 LinkedIn</a>
                 <a href="https://x.com/Rudra496" target="_blank" className="hover:text-rose transition">🐦 Twitter/X</a>
                 <a href="https://devpost.com/rudrasarker" target="_blank" className="hover:text-rose transition">🚀 DevPost</a>
-                <a href="https://www.youtube.com/@rudrasarker9732" target="_blank" className="hover:text-rose transition">📺 YouTube</a>
+                <a href="https://www.youtube.com/@rudrasarker496" target="_blank" className="hover:text-rose transition">📺 YouTube</a>
               </div>
               <p className="mt-2">Happy Mother&apos;s Day 💐</p>
               <p className="mt-1 text-xs">
